@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+    <fragment
+    android:id="@+id/homeFragment"
+    android:name="com.example.paperbuddy.ui.home.HomeFragment"
+    android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_generatePaperFragment"
+            app:destination="@id/generatePaperFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_paperDetailFragment"
+            app:destination="@id/paperDetailFragment"/>
+    </fragment>
+    <fragment
+        android:id="@+id/generatePaperFragment"
+        android:name="com.example.paperbuddy.ui.generate.GeneratePaperFragment"
+        android:label="fragment_generate_paper"
+        tools:layout="@layout/fragment_generate_paper" />
+    <fragment
+        android:id="@+id/paperDetailFragment"
+        android:name="com.example.paperbuddy.ui.detail.PaperDetailFragment"
+        android:label="fragment_paper_details"
+        tools:layout="@layout/fragment_paper_detail"
+        >
+        <action
+            android:id="@+id/action_paperDetailsFragment_to_quizFragment"
+            app:destination="@id/quizFragment" />
+        <action
+            android:id="@+id/action_paperDetailsFragment_to_homeFragment"
+            app:destination="@id/homeFragment"/>
+        <action
+            android:id="@+id/action_paperDetailsFragment_to_resultFragment"
+            app:destination="@id/resultFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/quizFragment"
+        android:name="com.example.paperbuddy.ui.quiz.QuizFragment"
+        android:label="fragment_quiz"
+        tools:layout="@layout/fragment_quiz" >
+        <action
+            android:id="@+id/action_quizFragment_to_resultFragment"
+            app:destination="@id/resultFragment" />
+"
+    </fragment>
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.example.paperbuddy.ui.result.ResultFragment"
+        android:label="fragment_result"
+        tools:layout="@layout/fragment_result" >
+        <action
+            android:id="@+id/action_resultFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <argument
+            android:name="score"
+            app:argType="integer" />
+        <argument
+            android:name="total"
+            app:argType="integer" />
+    </fragment>
+
+
+</navigation>

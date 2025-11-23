@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081765996860",
+    "project_id": "paperbuddy0-c804b",
+    "storage_bucket": "paperbuddy0-c804b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081765996860:android:f5a72ac80157bd7c9ad639",
+        "android_client_info": {
+          "package_name": "com.example.paperbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhGiKeUl_TpMuKwa52OEYnLbiSLutOiqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
